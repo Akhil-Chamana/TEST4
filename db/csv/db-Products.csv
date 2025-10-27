@@ -1,0 +1,4 @@
+ID;name;description;price;stock
+guid:1;Laptop;15-inch laptop;1200.00;10
+guid:2;Mouse;Wireless mouse;25.00;50
+guid:3;Keyboard;Mechanical keyboard;80.00;20

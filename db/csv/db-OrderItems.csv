@@ -1,0 +1,5 @@
+ID;order_ID;product_ID;quantity;unitPrice
+guid:1;guid:1;guid:1;1;1200.00
+guid:2;guid:1;guid:2;1;25.00
+guid:3;guid:1;guid:3;1;80.00
+guid:4;guid:2;guid:2;1;25.00
