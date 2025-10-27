@@ -9,7 +9,8 @@
   },
   "dependencies": {
     "@sap/cds": "^9",
-    "express": "^4"
+    "express": "^4",
+    "gh": "^2.8.9"
   },
   "devDependencies": {
     "@cap-js/sqlite": "^2",
@@ -19,7 +20,9 @@
     "requires": {
       "db": {
         "kind": "sqlite",
-        "model": ["db/vi"],
+        "model": [
+          "db/vi"
+        ],
         "credentials": {
           "database": "my.db"
         }

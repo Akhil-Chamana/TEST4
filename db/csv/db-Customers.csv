@@ -1,4 +1,4 @@
-ID;name;email;address
-guid:1;John Doe;john@example.com;123 Main St
-guid:2;Jane Smith;jane@example.com;456 Oak Ave
-
+ID,name,email,phoneNumber,address,loyaltyPoints,membershipLevel,createdAt,createdBy,modifiedAt,modifiedBy
+1,John Doe,john@example.com,1234567890,123 Main St,100,Gold,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+2,Jane Smith,jane@example.com,9876543210,456 Park Ave,50,Silver,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+3,Bob Johnson,bob@example.com,5555555555,789 Oak St,0,Bronze,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous

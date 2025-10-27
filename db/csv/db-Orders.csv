@@ -1,4 +1,4 @@
-ID;customer_ID;orderDate;totalAmount
-guid:1;guid:1;2025-10-24T10:00:00Z;1305.00
-guid:2;guid:2;2025-10-24T11:00:00Z;25.00
-
+ID,customer_ID,orderDate,totalAmount,status,paymentMethod,shippingAddress,createdAt,createdBy,modifiedAt,modifiedBy
+1,1,2025-10-24T18:30:00Z,1225,Pending,Credit Card,123 Main St,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+2,2,2025-10-24T19:00:00Z,37,Shipped,PayPal,456 Park Ave,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+3,3,2025-10-24T19:30:00Z,85,Delivered,Credit Card,789 Oak St,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous

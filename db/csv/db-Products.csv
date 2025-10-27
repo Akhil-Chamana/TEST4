@@ -1,4 +1,6 @@
-ID;name;description;price;stock
-guid:1;Laptop;15-inch laptop;1200.00;10
-guid:2;Mouse;Wireless mouse;25.00;50
-guid:3;Keyboard;Mechanical keyboard;80.00;20
+ID,name,description,price,stock,category,imageURL,rating,createdAt,createdBy,modifiedAt,modifiedBy
+1,Laptop,15-inch laptop,1200,10,Electronics,https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80,4.5,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+2,Mouse,Wireless mouse,25,50,Electronics,https://images.unsplash.com/photo-1587825140708-9ff2c0b2e3e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80,4.0,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+3,Keyboard,Mechanical keyboard,80,20,Electronics,https://images.unsplash.com/photo-1593642634367-d91a135587b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80,4.2,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+4,Coffee Mug,Ceramic mug,12,100,Home,https://images.unsplash.com/photo-1567016546182-94b5b7dcfc6a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80,4.8,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+5,Notebook,200 pages notebook,5,200,Stationery,https://images.unsplash.com/photo-1544717305-2782549b5136?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80,4.1,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous

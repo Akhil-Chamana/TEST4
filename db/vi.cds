@@ -1,52 +1,70 @@
 namespace db;
 
-using {
-  cuid,
-  managed
-} from '@sap/cds/common';
+using { cuid, managed } from '@sap/cds/common';
 
-// Product table
+// --------------------
+// Products
+// --------------------
 entity Products : cuid, managed {
-  name         : String(100);
-  description  : String(255);
-  price        : Decimal(10,2);
-  stock        : Integer;
+    name        : String(100);
+    description : String(255);
+    price       : Decimal(10,2);
+    stock       : Integer;
+    category    : String(50);       // new field for filtering
+    imageURL    : String(255);      // new field for displaying images
+    rating      : Decimal(2,1);     // optional rating
 }
 
-// Customer table
+// --------------------
+// Customers
+// --------------------
 entity Customers : cuid, managed {
-  name         : String(100);
-  email        : String(100);
-  address      : String(255);
+    name             : String(100);
+    email            : String(100);
+    phoneNumber      : String(20);  // new field
+    address          : String(255);
+    loyaltyPoints    : Integer;      // optional
+    membershipLevel  : String(50);  // optional
 }
 
-// Order table
+// --------------------
+// Orders
+// --------------------
 entity Orders : cuid, managed {
-  customer     : Association to Customers;  // one customer per order
-  orderDate    : DateTime @cds.on.insert : $now;
-  totalAmount  : Decimal(10,2);
+    customer        : Association to Customers;  // one customer per order
+    orderDate       : DateTime @cds.on.insert : $now;
+    totalAmount     : Decimal(10,2);
+    status          : String(20);   // new field: Pending, Shipped, Delivered
+    paymentMethod   : String(50);   // new field: Credit Card, PayPal
+    shippingAddress : String(255);  // new field
 }
 
-// Order items table (connection between order and product)
+// --------------------
+// OrderItems
+// --------------------
 entity OrderItems : cuid, managed {
-  order        : Association to Orders;     // many items per order
-  product      : Association to Products;   // product info
-  quantity     : Integer;
-  unitPrice    : Decimal(10,2);
+    order     : Association to Orders;
+    product   : Association to Products;
+    quantity  : Integer;
+    unitPrice : Decimal(10,2);
 }
 
-// 🔍 View: Join multiple tables to see full order info
+// --------------------
+// OrderSummary View with computed totalPrice
+// --------------------
 view OrderSummary as
   select from OrderItems
-    join Orders     on Orders.ID = OrderItems.ID
-    join Products   on Products.ID = OrderItems.ID
-    join Customers  on Customers.ID = Orders.ID
+    join Orders   on Orders.ID = OrderItems.ID
+    join Products on Products.ID = OrderItems.ID
+    join Customers on Customers.ID = Orders.ID
   {
     OrderItems.ID        as OrderItemID,
     Customers.name       as CustomerName,
     Products.name        as ProductName,
     Orders.orderDate     as OrderDate,
+    Orders.status        as Status,
     OrderItems.quantity  as Quantity,
     OrderItems.unitPrice as UnitPrice,
-    Orders.totalAmount   as TotalAmount
+    (OrderItems.quantity * OrderItems.unitPrice) as TotalPrice,
+    Orders.totalAmount   as TotalOrderAmount
   };

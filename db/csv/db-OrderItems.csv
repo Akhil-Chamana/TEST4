@@ -1,5 +1,7 @@
-ID;order_ID;product_ID;quantity;unitPrice
-guid:1;guid:1;guid:1;1;1200.00
-guid:2;guid:1;guid:2;1;25.00
-guid:3;guid:1;guid:3;1;80.00
-guid:4;guid:2;guid:2;1;25.00
+ID,order_ID,product_ID,quantity,unitPrice,createdAt,createdBy,modifiedAt,modifiedBy
+1,1,1,1,1200,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+2,1,2,1,25,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+3,2,2,1,25,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+4,2,5,2,5,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+5,3,3,1,80,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
+6,3,4,1,12,2025-10-24T18:00:33Z,anonymous,2025-10-24T18:00:33Z,anonymous
